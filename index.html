@@ -1,61 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-AU">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Shaft Exchange: Download the beta</title>
-<meta name="description" content="A cheeky stock-market game with fake money, real rivals and petty power-ups. Beta download for Android and iPhone.">
-<meta name="robots" content="noindex">
-<link rel="stylesheet" href="site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101213">
+  <meta name="robots" content="noindex">
+  <title>The Shaft Exchange | Android beta</title>
+  <meta name="description" content="Buy and short fictional stocks, climb the leaderboard and get even with ridiculous powerups. Try the Android beta of The Shaft Exchange.">
+  <link rel="icon" href="assets/shaft-icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<div class="wrap">
-  <div class="title">The Shaft Exchange</div>
-  <p class="sub">Fake stocks. <span class="up">Real</span> <span class="down">rivalries.</span></p>
+<body class="landing">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top">The Shaft Exchange</a>
+      <nav aria-label="Main navigation">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#beta">Install help</a>
+      </nav>
+    </div>
+  </header>
 
-  <p>Buy low. Short high. Get pick-pocketed by someone called Soggy Noodle. It's a fast, funny trading game played with pretend money against other players. This is the <b>beta</b>: expect bugs, resets and the occasional market meltdown.</p>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="platform"><span aria-hidden="true"></span> Android beta</p>
+          <h1 id="hero-title">Trade smart.<br><em>Play dirty.</em></h1>
+          <p class="pitch">Buy and short fictional stocks, build your balance and climb the leaderboard. Use powerups to protect your positions or disrupt your rivals.</p>
 
-  <div class="btns">
-    <!-- Owner: put the APK link in href (e.g. a GitHub Release or Google Drive direct link) -->
-    <a class="btn android" id="apk" href="https://github.com/MAGMA-STUDIOS/shaftexchange/releases/latest/download/TheShaftExchange.apk">Android<small>Download the APK · beta (353 MB)</small></a>
-    <!-- Owner: put the TestFlight public link in href once Apple approves the beta -->
-    <a class="btn ios off" id="tf" href="TESTFLIGHT_LINK_HERE">iPhone<small>TestFlight: coming soon</small></a>
-  </div>
+          <div class="hero-actions">
+            <div class="platform-option">
+              <a class="download" href="https://github.com/magma-studios/shaftexchange/releases/latest/download/TheShaftExchange.apk" aria-describedby="android-build">
+                <span>Download Android beta</span>
+              </a>
+              <p class="build" id="android-build"><span class="apk-size">295 MB</span> APK <span aria-hidden="true">·</span> <a href="https://github.com/magma-studios/shaftexchange/releases/latest"><span class="apk-ver">v0.37.2</span> on GitHub</a></p>
+            </div>
+            <div class="platform-option">
+              <a class="secondary store-link" href="https://apps.apple.com/au/app/testflight/id899247664" aria-describedby="ios-status">Get TestFlight</a>
+              <p class="build" id="ios-status">iPhone beta invite coming soon</p>
+            </div>
+          </div>
 
-  <div class="panel">
-    <h2>Installing on Android</h2>
-    <ol>
-      <li>Tap <b>Android</b> above. Your phone may warn that the file could be harmful, which is normal for apps from outside the Play Store. Tap <b>Download anyway</b>.</li>
-      <li>Open the downloaded file. If asked, allow your browser to <b>install unknown apps</b> (Settings → Apps → your browser → Install unknown apps).</li>
-      <li>Tap <b>Install</b>. If Play Protect asks, choose <b>Install anyway</b>.</li>
-      <li>When there's a new version, the game will tell you. Come back here and install it over the top, and your account is kept.</li>
-    </ol>
-  </div>
+          <p class="disclosure">Trades use fictional cash. There are no real-money payouts.</p>
+          <a class="gameplay-link" href="#gameplay">See gameplay</a>
+        </div>
 
-  <div class="panel">
-    <h2>Installing on iPhone</h2>
-    <ol>
-      <li>Install Apple's free <b>TestFlight</b> app from the App Store.</li>
-      <li>Tap <b>iPhone</b> above, then <b>Accept</b> and <b>Install</b>.</li>
-    </ol>
-    <p class="fine">iPhones can't install apps straight from a website, so TestFlight is Apple's official way to try a beta.</p>
-  </div>
+        <figure class="hero-art">
+          <div class="screen">
+            <img src="assets/market.webp" width="720" height="1280" alt="The in-game Market screen with a simulated REDROC chart, illustrated stocks and green Buy and red Short buttons." fetchpriority="high">
+          </div>
+          <figcaption>Beta gameplay capture <span aria-hidden="true">·</span> Simulated money</figcaption>
+        </figure>
+      </div>
+    </section>
 
-  <div class="panel warn">
-    <h2>The fine print (honest version)</h2>
-    <ul>
-      <li>All money in the game is <b>fake</b>. It can't be bought, sold or cashed out.</li>
-      <li>Prices are simulated. Nothing here is financial advice.</li>
-      <li>Cheeky adult humour and innuendo: <b>17+ only</b>.</li>
-      <li>Some players are bots, and they're labelled.</li>
-      <li>Needs an internet connection.</li>
-    </ul>
-  </div>
+    <section class="gameplay" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="shell">
+        <h2 id="gameplay-title">Make the trade. Take it personally.</h2>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-art feature-art-market">
+              <img src="assets/market.webp" width="720" height="1280" loading="lazy" decoding="async" alt="">
+            </div>
+            <div class="feature-copy">
+              <h3>Make your call</h3>
+              <p>Think a stock is going up? Buy it. Think it’s about to tank? Short it. See what your read of the market is worth in pretend cash.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-art feature-art-powers">
+              <img src="assets/pick-pocket.webp" width="320" height="320" loading="lazy" decoding="async" alt="">
+              <img src="assets/lawyer-up.webp" width="320" height="320" loading="lazy" decoding="async" alt="">
+            </div>
+            <div class="feature-copy">
+              <h3>Get even</h3>
+              <p>Use Pick Pocket to pinch a rival’s in-game cash, or Lawyer Up to keep prying eyes off your trades.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-art feature-art-rank">
+              <img src="assets/leaderboard.webp" width="600" height="1067" loading="lazy" decoding="async" alt="The in-game weekly leaderboard shown with demo accounts.">
+            </div>
+            <div class="feature-copy">
+              <h3>Climb the leaderboard</h3>
+              <p>Build your balance, check the weekly standings and see who you have to beat next.</p>
+            </div>
+          </article>
+        </div>
+        <p class="capture-note">Game screens shown with demo accounts.</p>
+      </div>
+    </section>
 
-  <footer>
-    <a href="privacy.html">Privacy</a>·<a href="terms.html">Terms</a>·<a href="delete.html">Delete my account</a>
-    <p>© MAGMA STUDIOS · Contact: <a href="mailto:support@theshaftexchange.com">support@theshaftexchange.com</a></p>
+    <section class="beta" id="beta" aria-labelledby="beta-title">
+      <div class="shell beta-grid">
+        <div class="beta-copy">
+          <h2 id="beta-title">See you on the exchange.</h2>
+          <p>Try the Android beta and tell us what breaks, what’s funny and what you’d change.</p>
+          <div class="hero-actions">
+            <div class="platform-option">
+              <a class="download" href="https://github.com/magma-studios/shaftexchange/releases/latest/download/TheShaftExchange.apk" aria-describedby="beta-build">
+                <span>Download Android beta</span>
+              </a>
+              <p class="build" id="beta-build">Direct APK <span aria-hidden="true">·</span> <span class="apk-size">295 MB</span> <span aria-hidden="true">·</span> <span class="apk-ver">v0.37.2</span></p>
+            </div>
+            <div class="platform-option">
+              <a class="secondary store-link" href="https://apps.apple.com/au/app/testflight/id899247664" aria-describedby="beta-ios-status">Get TestFlight</a>
+              <p class="build" id="beta-ios-status">iPhone beta invite coming soon</p>
+            </div>
+          </div>
+
+          <p class="beta-note">Online play requires an internet connection. Adult humour, 17+. Beta bugs and progress resets are possible.</p>
+        </div>
+        <div class="help">
+          <h3>Before you install</h3>
+          <details>
+            <summary>How do I install the Android beta?</summary>
+            <ol>
+              <li>Download the APK from the MAGMA STUDIOS GitHub release linked on this page.</li>
+              <li>Open the downloaded file on your Android phone and follow Android’s installation prompts. If Android offers to scan the app, let the scan finish.</li>
+              <li>If Play Protect flags or blocks the app, stop the installation and <a href="mailto:support@theshaftexchange.com">email support</a>.</li>
+            </ol>
+          </details>
+          <details>
+            <summary>What about iPhone?</summary>
+            <p><a href="https://apps.apple.com/au/app/testflight/id899247664">Get Apple TestFlight</a> to get ready for the iPhone beta. The game invite will be posted here when it is available.</p>
+          </details>
+          <details>
+            <summary>Can I cash out my in-game balance?</summary>
+            <p>The market, stocks and trading cash are simulated. All trading results stay inside the game.</p>
+          </details>
+          <details>
+            <summary>Where are release notes and bug reports?</summary>
+            <p>See the <a href="https://github.com/magma-studios/shaftexchange/releases/latest">latest release notes</a> or <a href="https://github.com/magma-studios/shaftexchange/issues">report a beta issue</a> on GitHub. Bug reports are public, so leave personal details out.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© MAGMA STUDIOS</p>
+      <nav aria-label="Site information">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete.html">Delete my account</a>
+        <a class="footer-support" href="mailto:support@theshaftexchange.com">support@theshaftexchange.com</a>
+        <a href="https://github.com/magma-studios/shaftexchange/issues">Report a beta issue</a>
+      </nav>
+    </div>
   </footer>
-</div>
+  <script src="assets/release.js" defer></script>
 </body>
 </html>
+
+
+
+
