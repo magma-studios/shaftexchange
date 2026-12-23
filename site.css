@@ -198,3 +198,6 @@ footer a{margin:0 8px}
   .landing .hero-actions .platform-option{max-width:100%}
 }
 
+.landing .hero-actions .store-link.off,.landing .hero-actions .store-link.off:hover{
+  color:#a3aaa6;border-color:#4d5551;background:#1d211f;cursor:not-allowed;
+}
