@@ -201,3 +201,17 @@ footer a{margin:0 8px}
 .landing .hero-actions .store-link.off,.landing .hero-actions .store-link.off:hover{
   color:#a3aaa6;border-color:#4d5551;background:#1d211f;cursor:not-allowed;
 }
+
+/* Install pages: android.html, iphone.html, windows.html */
+.install{width:min(640px,calc(100% - 36px));margin-inline:auto;padding:38px 0 54px}
+.landing .install h1{font-size:clamp(2.3rem,9vw,3.6rem);margin-bottom:.5rem}
+.landing .install-needs{color:var(--soft);margin-bottom:1.5rem}
+.steps{list-style:none;margin:0 0 1.5rem;padding:0;display:grid;gap:1rem}
+.steps li{margin:0;display:grid;grid-template-columns:96px 1fr;gap:1.15rem;align-items:start;padding:1.15rem;border:1px solid #545b55;border-radius:6px;background:#1d2220}
+.landing .step-art{display:block;width:96px;height:96px;border-radius:22px}
+.landing .steps h2{font-size:clamp(1.5rem,5.5vw,1.9rem);margin:0 0 .45rem}
+.steps h2 span{color:var(--yellow);margin-right:.15em}
+.landing .steps p{margin:0 0 .85rem;color:#d7dcd4}
+.landing .steps li p:last-child{margin-bottom:0}
+.landing .install-foot{color:var(--soft);font-size:.92rem;margin-bottom:.7rem}
+@media(max-width:420px){.steps li{grid-template-columns:72px 1fr;gap:.9rem;padding:1rem}.landing .step-art{width:72px;height:72px;border-radius:17px}}
